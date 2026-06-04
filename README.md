@@ -58,7 +58,7 @@ src/
 
 ## 🎨 Visual
 
-Design artesanal/gourmet com paleta âmbar e tipografia editorial (Playfair Display + DM Sans).
+Design artesanal/gourmet com paleta âmbar 
 
 ---
 
