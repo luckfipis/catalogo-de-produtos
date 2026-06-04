@@ -62,4 +62,4 @@ Design artesanal/gourmet com paleta âmbar e tipografia editorial (Playfair Disp
 
 ---
 
-Desenvolvido para a atividade prática do módulo de React.
+
